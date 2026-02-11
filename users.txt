@@ -1,0 +1,2 @@
+john|admin|john@gmail.com|$2y$10$N7KfdLpex20JGbKDRt1uyumEDBXik7xtIty7KVUZgzIgEUm6aeC.C
+ali|admin|ali@gmail.com|$2y$10$c9a91vaNOzviinIqVbMNc.M6UlxiwbukIUXw.u.FfjijWfANQ0HbK
